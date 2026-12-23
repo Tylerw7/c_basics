@@ -1,16 +1,12 @@
 package main
 
 import (
-	"fmt"
-	"os"
+	"net/http"
 )
 
-func main() {
-	printName([]string{os.Args[1]})
-}
+const PORT = ":8080"
 
-func printName(x []string) {
-	for _, letter := range x {
-		fmt.Printf("\n", letter)
-	}
+func main() {
+	http.Handle("/", http.FileServer(http.Dir("/var/www")))
+	http.ListenAndServe(PORT, nil)
 }
