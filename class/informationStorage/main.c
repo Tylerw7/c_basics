@@ -65,6 +65,14 @@
 // C. 0xA8B3D to binary
 // D. binary 1100100010110110010110 to hexadecimal
 
+// To avoid the vagaries of relying on “typical” sizes and different compiler set-
+// tings, ISO C99 introduced a class of data types where the data sizes are fixed
+
+// regardless of compiler and machine settings. Among these are data types int32_t
+// and int64_t, having exactly 4 and 8 bytes, respectively. Using fixed-size integer
+
+// types is the best way for programmers to have close control over data represen-
+// tations.
 
 
 
