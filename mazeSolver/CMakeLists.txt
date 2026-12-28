@@ -14,6 +14,6 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(raylib)
 
-add_executable(maze_solver main.c)
+add_executable(maze_solver main.c finished.c)
 
 target_link_libraries(maze_solver PRIVATE raylib)
