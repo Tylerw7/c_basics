@@ -1,8 +1,14 @@
-#include <stdio.h>
+#include "raylib.h"
 #include <stdbool.h>
+#include <stdio.h>
 
-#define ROWS 8
+#define ROWS 9
 #define COLS 11
+
+#define CELL_SIZE 60
+
+#define SCREEN_WIDTH  760
+#define SCREEN_HEIGHT 720
 
 char maze[ROWS][COLS + 1] = {
     "###########",
@@ -10,8 +16,9 @@ char maze[ROWS][COLS + 1] = {
     "# # ##### #",
     "#   #     #",
     "### # ### #",
-    "#   #   # #",
-    "# ##### #E#",
+    "#         #",
+    "# ####### #",
+    "#        E#",
     "###########"
 };
 
@@ -20,6 +27,8 @@ char maze[ROWS][COLS + 1] = {
 int main()
 {
 
+    printf("Main file running.");
 
-    return 0;
+
+    return 0; 
 }
