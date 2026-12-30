@@ -14,6 +14,7 @@ void show_bytes(byte_pointer start, size_t len)
     printf("\n");
 }
 
+
 void show_int(int x)
 {
     show_bytes((byte_pointer) &x, sizeof(int));
@@ -23,8 +24,8 @@ void show_int(int x)
 int main()
 {
     int x = 256;
-    printf("%p",(void *)&x);
-    printf("\n");
+    
     show_int(x);
+    
     return 0;
 }
